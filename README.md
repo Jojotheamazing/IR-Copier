@@ -57,6 +57,7 @@ Note: While most devices use 38khz frequency (including led strips, TVs, fans, a
 <img width="480" height="640" alt="image2 (1)" src="https://github.com/user-attachments/assets/844da2ec-0d0b-45dd-a3bb-b008826c5910" />
 <img width="480" height="640" alt="image1 (4)" src="https://github.com/user-attachments/assets/428e647a-25a8-4202-8f46-6d2c6bec37d3" />
 
+https://youtube.com/shorts/YCL3Dhnek4I?feature=share
 
 https://github.com/user-attachments/assets/b96b28e6-cf74-4f7b-8765-85a2050d9c87
 
