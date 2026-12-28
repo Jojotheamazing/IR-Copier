@@ -40,3 +40,6 @@ All files to recreate the project are in this repo.
 
 # **Schematic (pdf in files)**
 <img width="1012" height="883" alt="image" src="https://github.com/user-attachments/assets/975ef3d9-e6c2-490b-93b3-f01d37a07f51" />
+
+Public onshape document: https://cad.onshape.com/documents/f4146ad28c01175811564238/w/35153bbfae718c048b7932c4/e/e753ca2bba9997dac37e4016
+
