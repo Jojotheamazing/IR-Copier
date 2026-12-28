@@ -6,27 +6,7 @@ An esp32 c3 mini as the core proccessor
 5 smd programmable buttons  
 IR Receiver to copy the signal  
 IR Transmitter to mimic the copied signal  
-A blue led inducator  
-
-Some esp32 c3 boards require to hold the boot button while powering it to enable them and upload the code  
-For this sketch you will need the IRRemote library by shirridd. z3t0, ArminJo
-
-# How to use:
-1) Plug the usb to power the device
-2) Hold the button you want to program for 3 seconds until the blue light starts flashing
-3) Point the wanted IR signal to the device it should pick it up and stop flashing
-4) Give it a try!! Press the now programmed button and the transmiter mimics the signal!!
-
-The device holds memory so no need to re-program the buttons after disconecting and reconecting the device from power
-
-Note: While most devices use 38khz frequency (including led strips, TVs, fans, air conditions, etc) many other electronics are out of reach and require different hardware.
-
-# **⚠️IMPORTANT⚠️:**  
-For educational purpose only.  
-Please ensure this device is used strictly in accordance with local laws and regulations.   
-Any unlawful use isn't my responsibility. 
-
-All files to recreate the project are in this repo.
+A blue led inducator
 
 # **BOM**
 | Item | Quantity | Price | Supplier/Link | Description/Notes | Actual Cost (based on quantity used) |
@@ -49,6 +29,24 @@ All files to recreate the project are in this repo.
 
 Public onshape document: https://cad.onshape.com/documents/f4146ad28c01175811564238/w/35153bbfae718c048b7932c4/e/e753ca2bba9997dac37e4016
 
+# Instalation guide
+1) Plug you esp32 c3 mini to your computer.
+2) !Some esp32 c3 boards require to hold the boot button while powering it to enable them and upload the code!
+3) Open arduino IDE choose the correct COM port and board
+4) Instal the IRRemote library by shirridd. z3t0, ArminJo
+5) Hit upload!
+Done!!
+
+# How to use:
+1) Plug the usb to power the device
+2) Hold the button you want to program for 3 seconds until the blue light starts flashing
+3) Point the wanted IR signal to the device it should pick it up and stop flashing
+4) Give it a try!! Press the now programmed button and the transmiter mimics the signal!!
+
+The device holds memory so no need to re-program the buttons after disconecting and reconecting the device from power
+
+Note: While most devices use 38khz frequency (including led strips, TVs, fans, air conditions, etc) many other electronics are out of reach and require different hardware.
+
 # Final product
 
 <img width="640" height="480" alt="image0 (11)" src="https://github.com/user-attachments/assets/59d742a5-e251-4eb7-8c26-a4d7e5220112" /><img width="640" height="480" alt="image1 (5)" src="https://github.com/user-attachments/assets/3363db88-a4a4-4194-a2b9-e056ec71ac03" />
@@ -62,3 +60,9 @@ Public onshape document: https://cad.onshape.com/documents/f4146ad28c01175811564
 
 https://github.com/user-attachments/assets/b96b28e6-cf74-4f7b-8765-85a2050d9c87
 
+# **⚠️IMPORTANT⚠️:**  
+For educational purpose only.  
+Please ensure this device is used strictly in accordance with local laws and regulations.   
+Any unlawful use isn't my responsibility. 
+
+All files to recreate the project are in this repo.
