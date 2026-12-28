@@ -54,3 +54,5 @@ Public onshape document: https://cad.onshape.com/documents/f4146ad28c01175811564
 <img width="480" height="640" alt="image1 (4)" src="https://github.com/user-attachments/assets/428e647a-25a8-4202-8f46-6d2c6bec37d3" />
 
 
+https://github.com/user-attachments/assets/b96b28e6-cf74-4f7b-8765-85a2050d9c87
+
