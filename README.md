@@ -37,3 +37,6 @@ All files to recreate the project are in this repo.
 |3d printing fillament any kind| 10gr | €10/spool|~| Use any filament you own or make an enclosure from cardboard!!| €0.1|
 
 **You will also need cable anything above 30awg works (I personally advise using 30 awg)**
+
+# **Schematic (pdf in files)**
+<img width="1012" height="883" alt="image" src="https://github.com/user-attachments/assets/975ef3d9-e6c2-490b-93b3-f01d37a07f51" />
