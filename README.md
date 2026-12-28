@@ -8,6 +8,9 @@ IR Receiver to copy the signal
 IR Transmitter to mimic the copied signal  
 A blue led inducator  
 
+Some esp32 c3 boards require to hold the boot button while powering it to enable them and upload the code  
+For this sketch you will need the IRRemote library by shirridd. z3t0, ArminJo
+
 # How to use:
 1) Plug the usb to power the device
 2) Hold the button you want to program for 3 seconds until the blue light starts flashing
