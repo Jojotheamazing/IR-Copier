@@ -41,5 +41,16 @@ All files to recreate the project are in this repo.
 # **Schematic (pdf in files)**
 <img width="1012" height="883" alt="image" src="https://github.com/user-attachments/assets/975ef3d9-e6c2-490b-93b3-f01d37a07f51" />
 
+
+
+
 Public onshape document: https://cad.onshape.com/documents/f4146ad28c01175811564238/w/35153bbfae718c048b7932c4/e/e753ca2bba9997dac37e4016
+
+# Final product
+
+<img width="480" height="640" alt="image3 (1)" src="https://github.com/user-attachments/assets/9f9f2211-f218-4630-baff-965ce35ae643" />
+<img width="480" height="640" alt="image0 (10)" src="https://github.com/user-attachments/assets/a0cd0a73-2db9-4643-9fcd-b5467000943f" />
+<img width="480" height="640" alt="image2 (1)" src="https://github.com/user-attachments/assets/844da2ec-0d0b-45dd-a3bb-b008826c5910" />
+<img width="480" height="640" alt="image1 (4)" src="https://github.com/user-attachments/assets/428e647a-25a8-4202-8f46-6d2c6bec37d3" />
+
 
