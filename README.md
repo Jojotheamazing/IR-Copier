@@ -48,6 +48,9 @@ Public onshape document: https://cad.onshape.com/documents/f4146ad28c01175811564
 
 # Final product
 
+<img width="640" height="480" alt="image0 (11)" src="https://github.com/user-attachments/assets/59d742a5-e251-4eb7-8c26-a4d7e5220112" /><img width="640" height="480" alt="image1 (5)" src="https://github.com/user-attachments/assets/3363db88-a4a4-4194-a2b9-e056ec71ac03" />
+
+
 <img width="480" height="640" alt="image3 (1)" src="https://github.com/user-attachments/assets/9f9f2211-f218-4630-baff-965ce35ae643" />
 <img width="480" height="640" alt="image0 (10)" src="https://github.com/user-attachments/assets/a0cd0a73-2db9-4643-9fcd-b5467000943f" />
 <img width="480" height="640" alt="image2 (1)" src="https://github.com/user-attachments/assets/844da2ec-0d0b-45dd-a3bb-b008826c5910" />
