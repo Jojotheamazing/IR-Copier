@@ -22,7 +22,8 @@ A blue led inducator
 **You will also need cable anything above 30awg works (I personally advise using 30 awg)**
 
 # **Schematic (pdf in files)**
-<img width="1012" height="883" alt="image" src="https://github.com/user-attachments/assets/975ef3d9-e6c2-490b-93b3-f01d37a07f51" />
+<img width="1087" height="871" alt="image" src="https://github.com/user-attachments/assets/70bde6f4-2689-4201-bfa3-55c8f9d80424" />
+
 
 
 
